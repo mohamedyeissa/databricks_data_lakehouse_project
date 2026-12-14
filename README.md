@@ -1,1 +1,0 @@
-# databricks_data_lakehouse_project
